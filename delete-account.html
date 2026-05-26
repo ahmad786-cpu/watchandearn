@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account – WatchAndEarn</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d0d1a;
+      color: #e0e0e0;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #e53935 0%, #b71c1c 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .logo { font-size: 52px; }
+    header h1 { font-size: 2rem; font-weight: 800; color: #fff; margin-top: 12px; }
+    header p { color: rgba(255,255,255,0.75); margin-top: 8px; font-size: 0.95rem; }
+    .container { max-width: 820px; margin: 0 auto; padding: 48px 24px 80px; }
+    .card {
+      background: #1a1a2e;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .card h2 {
+      font-size: 1.15rem; font-weight: 700; color: #ef5350;
+      margin-bottom: 16px; display: flex; align-items: center; gap: 10px;
+    }
+    .card p, .card li { font-size: 0.95rem; color: #c0c0d0; margin-bottom: 10px; }
+    .card ul { padding-left: 20px; }
+    .card ul li { margin-bottom: 8px; }
+    .steps {
+      counter-reset: step-counter;
+      list-style: none;
+      padding: 0;
+    }
+    .steps li {
+      counter-increment: step-counter;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 16px;
+      padding: 16px;
+      background: rgba(255,255,255,0.03);
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .steps li::before {
+      content: counter(step-counter);
+      background: #ef5350;
+      color: white;
+      font-weight: 800;
+      font-size: 0.85rem;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .highlight {
+      background: rgba(239, 83, 80, 0.1);
+      border-left: 3px solid #ef5350;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: #b0b0c8;
+    }
+    .email-btn {
+      display: inline-block;
+      margin-top: 16px;
+      background: #ef5350;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .email-btn:hover { background: #e53935; }
+    a { color: #ef9a9a; text-decoration: none; }
+    footer {
+      text-align: center; padding: 24px;
+      font-size: 0.82rem; color: rgba(255,255,255,0.25);
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🗑️</div>
+  <h1>Delete Your Account</h1>
+  <p>WatchAndEarn — Account & Data Deletion</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>⚠️ Before You Delete</h2>
+    <p>Deleting your account is <strong>permanent and cannot be undone.</strong> You will lose:</p>
+    <ul>
+      <li>All your earned coins and balance</li>
+      <li>Your redemption history</li>
+      <li>Your referral code and referral bonuses</li>
+      <li>Your streak and leaderboard ranking</li>
+    </ul>
+    <div class="highlight">
+      Any pending redemption requests (PUBG UC / Free Fire Diamonds) will be <strong>cancelled</strong> and coins will not be refunded.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📋 How to Request Account Deletion</h2>
+    <ol class="steps">
+      <li>Send an email to <strong>af6781114@gmail.com</strong> with the subject line: <strong>"Delete My Account"</strong></li>
+      <li>Include your registered email address in the message body</li>
+      <li>We will verify your identity and process the deletion within <strong>7 business days</strong></li>
+      <li>You will receive a confirmation email once your account has been deleted</li>
+    </ol>
+    <a class="email-btn" href="mailto:af6781114@gmail.com?subject=Delete%20My%20Account&body=Please%20delete%20my%20WatchAndEarn%20account.%0A%0ARegistered%20email%3A%20">
+      📧 Send Deletion Request
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>🗄️ What Data Gets Deleted</h2>
+    <ul>
+      <li>✅ Your name and email address</li>
+      <li>✅ Coin balance and transaction history</li>
+      <li>✅ Redemption requests</li>
+      <li>✅ Referral data</li>
+      <li>✅ All app activity and usage data</li>
+    </ul>
+    <div class="highlight">
+      All personal data is permanently deleted within <strong>7 business days</strong> of your request.
+      Anonymised, non-identifiable usage statistics may be retained for analytics purposes.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📧 Contact Us</h2>
+    <p>For any questions about account deletion or your data:</p>
+    <div class="highlight">
+      📧 <strong><a href="mailto:af6781114@gmail.com">af6781114@gmail.com</a></strong><br/>
+      📱 App: WatchAndEarn
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2026 WatchAndEarn. All rights reserved.
+</footer>
+
+</body>
+</html>
